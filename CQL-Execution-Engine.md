@@ -63,4 +63,4 @@ ExpressionDef expression = context.resolveExpressionRef("PRIORAUTH_GRANTED");
 Object result = expression.evaluate(context);
 ```
 
-Note: the `BundleRetrieveProvider` and `ModelResolver` are not from the opencds CQL engine but modified versions.
+Note: the `BundleRetrieveProvider` and `ModelResolver` are not from the opencds CQL engine but modified versions. They are included in the Rules package of this repository.
