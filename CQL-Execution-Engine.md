@@ -1,5 +1,5 @@
 # Motivation
-The CQL Execution engine is used by the Prior Auth Rules to execute the rules against the Claim Bundle to determine a disposition automatically. The Implementation Guide does not require CQL but since it is an industry standard this Reference Implementation is using CQL as a proof of concept. For more information see the wiki page for the [Rules Engine](https://github.com/HL7-DaVinci/prior-auth/wiki/Rules-Engine)
+The CQL Execution engine is used by the Prior Auth Rules to execute the rules against the Claim Bundle to determine a disposition automatically. The Implementation Guide does not require CQL but since it is an industry standard this Reference Implementation is using CQL as a proof of concept. For more information see the wiki page for the [Rules Engine](https://github.com/HL7-DaVinci/prior-auth/wiki/Rules-Engine).
 
 The Java CQL Engine can be a little finicky so any changes are documented here.
 
