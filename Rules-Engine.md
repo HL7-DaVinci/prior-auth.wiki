@@ -18,3 +18,10 @@ Each request must be mapped to a specific rule file to execute. This mapping is 
 Note: this process is currently being discussed as the (system, code) pair is _NOT_ unique.
 
 ## Steps to Execution
+The flow of the rules engine is as follows:
+0. Before submitting a claim: rule files are created and converted to ELM. The Rules table is populated with the mapping
+1. For each `Claim.item` in the request a new thread is created to compute the disposition of that item.
+2. The system and code are used to map the request to a rule
+3. CQL setup: creating a library (from the ELM), a context, and adding the Bundle to the context data provider
+4. The `PRIORAUTH_GRANTED` rule is executed. If this returns `true` then the disposition is granted. If this returns `false` proceed to step 5
+5. The `PRIORAUTH_PENDED` rule is executed. If the request could not be granted then it is either denied or pended. If this returns `true` then the disposition is pended. If it returns `false` then the disposition is denied.
