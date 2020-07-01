@@ -10,8 +10,11 @@ The necessary rule files for the rule engine are located in the [CDS-Library](ht
 The CQL rule files are expected to have two expression definitions: `PRIORAUTH_GRANTED` and `PRIORAUTH_PENDED`. These two expressions must return a boolean value. The `PRIORAUTH_GRANTED` expression returns true if the request is approved. The `PRIORAUTH_PENDED` expressions returns true if the request needs to be pended. See "Steps to Execution" below to understand how these rules are used.
 
 ## CQL to ELM
-For performance reasons the rules engine utilizes 
+For performance reasons the rules engine utilizes the preconverted ELM instead of translating the CQL on each request. The ELM files are also in the CDS-Library. The debug endpoint of this reference implementation provides two tools for assisting in the conversion. The first is the `POST debug/Convert` endpoint. Posting to this endpoint with the contents of a CQL file in the body will return the translated ELM (as XML). The second is the `POST debug/ConvertAll` endpoint. Posting to this endpoint (no body required) will automatically convert all of the prior auth CQL rule files in the CDS-Library into ELM (overwriting previous contents of the ELM files if they exist).
 
 ## Rule Mapping
+Each request must be mapped to a specific rule file to execute. This mapping is done by the `Rules` table. Everytime the server starts up the `TopicMetadata` from CDS-Library is used to populate the table. The system and code of the requested `Claim.item` is used to determine which rule file to execute. 
+
+Note: this process is currently being discussed as the (system, code) pair is _NOT_ unique.
 
 ## Steps to Execution
