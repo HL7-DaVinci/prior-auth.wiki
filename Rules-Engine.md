@@ -1,1 +1,17 @@
-# Coming soon
+## Purpose
+The Rules Engine allows for dynamic and automatic claim disposition. When a Prior Authorization request is made a response must be given within 15 seconds. This requires an automated engine to determine the disposition of the claim. In some cases it may be necessary for human intervention but the hope is the majority of prior authorization requests will be handled automatically by this rules engine. 
+
+This reference implementation utilizes the [CDS-Library](https://github.com/HL7-DaVinci/CDS-Library) for the rules. The rules are CQL files which are executed against the Claim Bundle. There is no requirement to implement the Rules Engine as done here. This is simply to illustrate one possible way of implementing the rules.
+
+## CDS-Library
+The necessary rule files for the rule engine are located in the [CDS-Library](https://github.com/HL7-DaVinci/CDS-Library). After cloning this repo the rules engine must be configured to point to that location by updating the relative path in `config.properties`.
+
+## CQL Files
+The CQL rule files are expected to have two expression definitions: `PRIORAUTH_GRANTED` and `PRIORAUTH_PENDED`. These two expressions must return a boolean value. The `PRIORAUTH_GRANTED` expression returns true if the request is approved. The `PRIORAUTH_PENDED` expressions returns true if the request needs to be pended. See "Steps to Execution" below to understand how these rules are used.
+
+## CQL to ELM
+For performance reasons the rules engine utilizes 
+
+## Rule Mapping
+
+## Steps to Execution
