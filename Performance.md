@@ -17,7 +17,7 @@ The process to translate CQL into ELM is non-trivial yet the output is constant.
 
 Both approaches accomplish the same task except in the first the server is never responsible for the conversion as the ELM is manually made accessible, whereas the second approach is more dynamic and does not require pre-converting the CQL into ELM before starting the server.
 
-The reference implementation is actively implementing the first approach.
+This reference implementation has implemented the first approach and provides a debug tool `debug/ConvertAll` to convert all of the PriorAuth CQL files in the CDS-Library into ELM.
 
 ## Load Balancing
 This reference implementation is used as a proof of concept for the details inside the implementation guide. A production system should expect to recieve multiple concurrent requests. In order to achieve this result without giving up performance, implementers should design some system to process each incoming request in its own task and in parallel.
