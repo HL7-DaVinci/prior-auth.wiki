@@ -1,6 +1,6 @@
 # Prior Authorization Support (PAS) Connections
 
-This Wiki page is a self sufficient guide to get you started connecting to our server. This Reference Implementation (RI) is open source (Apache 2.0) so it can be copied, modified, and reused in any way. Details on running the server can be found on the repository [README](https://github.com/HL7-DaVinci/prior-auth). A cloud version of the server is also hosted by Logica Health at http://davinci-prior-auth.logicahealth.org/fhir
+This Wiki page is a self sufficient guide to get you started connecting to our server. This Reference Implementation (RI) is open source (Apache 2.0) so it can be copied, modified, and reused in any way. Details on running the server can be found on the repository [README](https://github.com/HL7-DaVinci/prior-auth). A cloud version of the server is also hosted by Logica Health at https://davinci-prior-auth.logicahealth.org/fhir
 
 ## Logica Endpoints
 
@@ -8,10 +8,10 @@ Below are some important endpoints to get you started.
 
 | Name | Endpoint |
 | ---- | -------- |
-| FHIR Base | http://davinci-prior-auth.logicahealth.org/fhir |
-| Metadata | http://davinci-prior-auth.logicahealth.org/fhir/metadata |
-| Client Registration | http://davinci-prior-auth.logicahealth.org/fhir/auth/register |
-| Authorization Token | http://davinci-prior-auth.logicahealth.org/fhir/auth/token |
+| FHIR Base | https://davinci-prior-auth.logicahealth.org/fhir |
+| Metadata | https://davinci-prior-auth.logicahealth.org/fhir/metadata |
+| Client Registration | https://davinci-prior-auth.logicahealth.org/fhir/auth/register |
+| Authorization Token | https://davinci-prior-auth.logicahealth.org/fhir/auth/token |
 
 ## Authorization
 
