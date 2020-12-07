@@ -27,3 +27,5 @@ Content-Type application/json
 ```
 
 For testing purposes an admin key is available for clients who do not support this workflow yet. All requests to the server must include `Authorization` header. The admin token is `Y3YWq2l08kvFqy50fQJY`.
+
+NOTE: This reference implementation currently only supports jwks using RS384 even though EC384 is also permissible.
