@@ -22,7 +22,9 @@ HTTPS POST /fhir/auth/register
 Content-Type application/json
 {
    jwks: { /* JWKS object for public key */}
-   jwks_url: "/* URL to obtain the jwks */"
+   jwks_url: /* URL to obtain the jwks */
+   organization_name: /* Human readable name of Organization */
+   organization_contact: /* Email or phone number */
 }
 ```
 
