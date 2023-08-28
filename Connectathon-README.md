@@ -8,10 +8,10 @@ Below are some important endpoints to get you started.
 
 | Name | Endpoint |
 | ---- | -------- |
-| FHIR Base | https://davinci-prior-auth.logicahealth.org/fhir |
-| Metadata | https://davinci-prior-auth.logicahealth.org/fhir/metadata |
-| Client Registration | https://davinci-prior-auth.logicahealth.org/fhir/auth/register |
-| Authorization Token | https://davinci-prior-auth.logicahealth.org/fhir/auth/token |
+| FHIR Base | https://prior-auth.davinci.hl7.org/fhir |
+| Metadata | https://prior-auth.davinci.hl7.org/fhir/metadata |
+| Client Registration | https://prior-auth.davinci.hl7.org/fhir/auth/register |
+| Authorization Token | https://prior-auth.davinci.hl7.org/fhir/auth/token |
 
 ## Authorization
 
