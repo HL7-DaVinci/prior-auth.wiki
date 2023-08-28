@@ -1,6 +1,6 @@
 # Prior Authorization Support (PAS) Connections
 
-This Wiki page is a self sufficient guide to get you started connecting to our server. This Reference Implementation (RI) is open source (Apache 2.0) so it can be copied, modified, and reused in any way. Details on running the server can be found on the repository [README](https://github.com/HL7-DaVinci/prior-auth). A cloud version of the server is also hosted by Logica Health at https://davinci-prior-auth.logicahealth.org/fhir
+This Wiki page is a self sufficient guide to get you started connecting to our server. This Reference Implementation (RI) is open source (Apache 2.0) so it can be copied, modified, and reused in any way. Details on running the server can be found on the repository [README](https://github.com/HL7-DaVinci/prior-auth). A cloud version of the server is also hosted by Logica Health at https://prior-auth.davinci.hl7.org/fhir
 
 ## Logica Endpoints
 
